@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run User Directory",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}\\server.js",
+      "runtimeExecutable": "${env:ProgramFiles}\\nodejs\\node.exe",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}\\.env",
+      "serverReadyAction": {
+        "pattern": "User directory running at (https?://\\S+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}

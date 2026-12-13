@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>User Directory</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <p class="eyebrow">COMMUNITY</p>
+        <h1>A place to connect.</h1>
+        <p class="subtitle">Create an account and meet the people who have joined.</p>
+      </header>
+
+      <section class="layout" aria-label="User registration and directory">
+        <form class="card form-card" id="register-form">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">GET STARTED</p>
+              <h2>Join the directory</h2>
+            </div>
+            <span class="heading-mark" aria-hidden="true">+</span>
+          </div>
+
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Your name" required>
+
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required>
+          <p class="hint">Your password is securely hashed and never shown in the directory.</p>
+
+          <p class="message" id="form-message" role="status" aria-live="polite"></p>
+          <button type="submit" id="submit-button">Create account <span aria-hidden="true">→</span></button>
+        </form>
+
+        <section class="card directory-card" aria-labelledby="directory-title">
+          <div class="card-heading directory-heading">
+            <div>
+              <p class="eyebrow">THE COMMUNITY</p>
+              <h2 id="directory-title">Members</h2>
+            </div>
+            <span class="member-count" id="member-count">—</span>
+          </div>
+          <p class="directory-description">Everyone who has joined so far.</p>
+          <p class="message" id="directory-message" role="status" aria-live="polite"></p>
+          <ul class="user-list" id="user-list" aria-live="polite"></ul>
+        </section>
+      </section>
+      <footer>Built for a growing community.</footer>
+    </main>
+  </body>
+</html>
